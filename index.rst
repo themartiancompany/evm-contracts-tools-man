@@ -93,6 +93,8 @@ See also
 
 .. [12]  `EVM Contracts Tools Github git repository`_
 
+.. [13]  `LibEVM Documentation`_
+
 Bugs
 =======
 

@@ -23,3 +23,5 @@
      insert.domain.here/ethereum-address-validate.html
 .. _EVM Contracts Tools Github git repository:
      https://github.com/themartiancompany/evm-contract-tools
+.. _LibEVM documentation:
+     https://themartiancompany.github.io/libevm-docs
