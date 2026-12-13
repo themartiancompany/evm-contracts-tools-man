@@ -1,6 +1,8 @@
 .. |version| replace:: insert.version.here
 .. _evm-contract-call:
      insert.domain.here/evm-contract-call.html
+.. _evm-contract-bytecode-get:
+     insert.domain.here/evm-contract-bytecode-get.html
 .. _evm-contract-deployer-get:
      insert.domain.here/evm-contract-deployer-get.html
 .. _evm-contract-deployment-abi:
