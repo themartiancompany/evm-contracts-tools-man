@@ -26,6 +26,9 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
+.. role:: command(strong)
+.. role:: subcommand(strong)
 
 ========================
 evm-contract-call
@@ -41,7 +44,7 @@ Ethereum Virtual Machine-compatible Contract Caller
 Synopsis
 ========
 
-evm-contract-call *[options]* *address* *method* (*args*)
+:command:`evm-contract-call` *[options]* *address* *method* (*args*)
 
 
 Description
@@ -52,7 +55,7 @@ normal programs.
 
 The caller uses the Ethers JavaScript library to
 communicate with blockchain networks and integrates
-natively with and depends on evm-wallet
+natively with and depends on :command:`evm-wallet`
 but it's also possible to directly provide seeds files.
 
 
@@ -67,76 +70,135 @@ well as direct RPC addresses.
 Options
 =======
 
--t call-type, --call-type type                Static (read-only) or dynamic (read/write).
+-t call-type, --call-type type
+
+  Static (read-only) or dynamic (read/write).
 
 
 Call options
 ==============
 
--V msg-value, --msg-value value               How much *measure-unit* attach to the
-                                              transaction.
+-V msg-value, --msg-value value
 
--u measure-unit, --measure-unit unit          Measure unit for the transaction
-                                              value. It can be 'ether' or 'wei'.
-                                              Default value is 'ether'.
+  How much *measure-unit* attach to the
+  transaction.
 
--P price-gas, --price-gas price               I don't remember I have to check.
 
--r retries-max, --retries-max retries         Maximum number of retries before
-                                              declaring the call failed.
+-u measure-unit, --measure-unit unit
 
--T call-timeout --call-timeout seconds        Maximum number of seconds before
-                                              declaring the call failed.
+  Measure unit for the transaction
+  value. It can be 'ether' or 'wei'.
+  Default value is 'ether'.
+
+
+-P price-gas, --price-gas price
+
+  I don't remember I have to check.
+  It can have value 'auto', 'fast',
+  'nextblock' and a gas price value.
+
+
+-r retries-max, --retries-max retries
+
+  Maximum number of retries before
+  declaring the call failed.
+
+
+-T call-timeout --call-timeout seconds
+
+  Maximum number of seconds before
+  declaring the call failed.
 
 
 Contract options
 ===================
 
--A abi, --abi path                            Contract ABI path.
+-A abi, --abi path
 
--B bytecode, --bytecode path                  Contract bytecode path.
+  Contract ABI path.
 
--C compiler-output, --compiler-output path    Contract compiler output
-                                              path (the hardhat artifact).
 
--I, --index-retrieve                          Enables retrieving contracts'
-                                              artifacts from the EVM Contracts
-                                              Source Index.
+-B bytecode, --bytecode path
+
+  Contract bytecode path.
+
+
+-C compiler-output, --compiler-output path
+
+  Contract compiler output
+  path (the hardhat artifact).
+
+
+-I, --index-retrieve
+
+  Enables retrieving contracts'
+  artifacts from the EVM Contracts
+  Source Index.
 
 
 Credentials options
 =====================
 
--N wallet-name, --wallet-name name            EVM wallet name.
+-N wallet-name, --wallet-name name
 
--w wallet-path, --wallet-path path            EVM wallet file path.
+  EVM wallet name.
 
--p wallet-password, --wallet-password path    EVM wallet password file.
 
--s wallet-seed, --wallet-seed path            Standard 12-words seed phrase file.
+-w wallet-path, --wallet-path path
 
--k api-key, --api-key path                    Etherscan-like service key.
+  EVM wallet file path.
+
+
+-p wallet-password, --wallet-password path
+
+  EVM wallet password file.
+
+
+-s wallet-seed, --wallet-seed path
+
+  Standard 12-words seed phrase file.
+
+
+-k api-key, --api-key path
+
+  Etherscan-like service key.
 
 
 LibEVM options
 ================
 
--a, --auth                                    Call authentication.
+-a, --auth
 
--n network, --network network                 EVM network name. Accepted values
-                                              are all those supported by
-                                              evm-chains-info as well as RPC addresses.
+  Call authentication.
 
--S rpc-selection, --rpc-selection criterion   RPC selection method. It can be
-                                              'kirsh' or 'random'.
+
+-n network, --network network
+
+  EVM network name. Accepted values
+  are all those supported by
+  :command:`evm-chains-info` as well as RPC addresses.
+
+
+-S rpc-selection, --rpc-selection criterion
+
+  RPC selection method.
+  It can be 'kirsh' or 'random'.
 
 
 Application options
 =====================
 
--h, --help                                    Display help.
--c, --color                                   Enable color output
--v, --verbose                                 Enable verbose output
+-h, --help
+
+  Display help.
+
+-c, --color
+
+  Enable color output.
+
+-v, --verbose
+
+  Enable verbose output.
 
 
 Bugs
@@ -153,12 +215,29 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* evm-contract-deployer-get
-* evm-contract-deployment-address
-* evm-contract-deployments-dir
-* evm-contract-deployment-networks
-* evm-contract-deployment-versions
-* evm-contracts-abi-get
-* evm-wallet
+:man:`evm-contract-deployer-get`
+
+  Determines the deployer of a smart contract
+  given the deployment transaction.
+
+:man:`evm-contract-deployment-address`
+
+  Returns an EVM network's contract deployment address.
+
+:man:`evm-contract-deployments-dir`
+
+  Returns default deployments directory for an application.
+
+:man:`evm-contract-deployment-networks`
+
+Returns available networks for contract deployments on a network.
+
+:man:`evm-contract-deployment-versions`
+
+Returns available versions for contract deployments on a network.
+
+:man:`evm-contracts-abi-get`
+
+:man:`evm-wallet`
 
 .. include:: variables.rst

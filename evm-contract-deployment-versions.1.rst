@@ -26,6 +26,9 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
+.. role:: command(strong)
+.. role:: subcommand(strong)
 
 ========================================
 evm-contract-deployment-versions
@@ -41,7 +44,7 @@ Ethereum Virtual Machine (EVM) deployment versions discover tool
 Synopsis
 ========
 
-evm-contract-deployment-versions *[options]* *config-file*
+:command:`evm-contract-deployment-versions` *[options]* *config-file*
 
 
 Description
@@ -51,29 +54,39 @@ Description
 Returns available versions for contract deployments on a network.
 
 
-     -h                     This message.
-     -c                     Enable color output
-     -v                     Enable verbose output
-
-Returns an EVM network's contract deployment address.
-
-
 Options
 =======
 
--H, --display-highest                              Display highest version available.
+-H, --display-highest
 
--L, --display-lowest                               Display lowest version available.
+  Display highest version available.
 
--f format, --configuration-format format           Specify contracts deployments
-                                                   configuration format. It can be
-                                                   'bash' or 'json'.
 
--h, --help                                         Displays help.
+-L, --display-lowest
 
--c, --color                                        Enable color output
+  Display lowest version available.
 
--v, --verbose                                      Enable verbose output
+
+-f format, --configuration-format format
+
+  Specify contracts deployments
+  configuration format. It can be
+  'bash' or 'json'.
+
+
+-h, --help
+
+  Displays help.
+
+
+-c, --color
+
+  Enable color output.
+
+
+-v, --verbose
+
+  Enable verbose output.
 
 
 Bugs
@@ -91,12 +104,18 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* evm-contract-call
-* evm-contract-deployment-address
-* evm-contract-deployment-networks
-* evm-contract-deployment-versions
-* evm-contract-deployments-dir
-* evm-contracts-abi-get
-* evm-wallet
+:man:`evm-contract-call`
+
+:man:`evm-contract-deployment-address`
+
+:man:`evm-contract-deployment-networks`
+
+:man:`evm-contract-deployment-versions`
+
+:man:`evm-contract-deployments-dir`
+
+:man:`evm-contracts-abi-get`
+
+:man:`evm-wallet`
 
 .. include:: variables.rst

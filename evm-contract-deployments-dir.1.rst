@@ -45,9 +45,7 @@ evm-contract-deployments-dir *[options]* *app-name*
 Description
 ===========
 
-Returns default deployments directory for an application
-
-
+Returns default deployments directory for an application.
 
 
 Options
