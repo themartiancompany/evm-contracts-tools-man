@@ -48,7 +48,7 @@ Description
 ===========
 
 Returns an EVM network's contract deployment compiler output
-(HardHat json file).
+(HardHat 'json' file).
 
 
 Networks

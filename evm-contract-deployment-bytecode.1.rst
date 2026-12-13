@@ -48,7 +48,7 @@ Description
 ===========
 
 Returns an EVM network's contract deployment bytecode
-(solc .bin file).
+(a solc-generated '.bin' file).
 
 
 Networks

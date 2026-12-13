@@ -31,18 +31,57 @@
 EVM Contracts Tools manual pages
 ==============================================================================
 
-
 .. [1]  `evm-contract-call`_
+
+        Runs smart contract functions as if they were
+        normal programs.
+
+
 .. [2]  `evm-contract-deployer-get`_
+
+        Determines the deployer of a smart contract
+        given the deployment transaction.
+
+
 .. [3]  `evm-contract-deployment-abi`_
+
+        Returns an EVM network's contract deployment ABI.
+
+
 .. [4]  `evm-contract-deployment-address`_
+
+        Returns an EVM network's contract deployment address.
+
+
 .. [5]  `evm-contract-deployment-bytecode`_
+
+        Returns an EVM network's contract deployment bytecode
+        (a solc-generated '.bin' file).
+
+
 .. [6]  `evm-contract-deployment-compiler-output`_
+
+        Returns an EVM network's contract deployment compiler output
+        (HardHat 'json' file).
+
+
 .. [7]  `evm-contract-deployment-networks`_
+
+        Returns available networks for contract deployments on a network.
+
 .. [8]  `evm-contract-deployment-versions`_
+
+        Returns available versions for contract deployments on a network.
+
+
 .. [9]  `evm-contract-deployments-dir`_
+
+        Returns default deployments directory for an application.
+
+
 .. [10]  `ethereum-address-validate`_
 
+         Checks whether an address is valid.
 
 See also
 ============

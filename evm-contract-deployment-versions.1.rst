@@ -50,7 +50,6 @@ Synopsis
 Description
 ===========
 
-
 Returns available versions for contract deployments on a network.
 
 

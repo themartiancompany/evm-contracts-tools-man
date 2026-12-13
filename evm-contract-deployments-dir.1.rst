@@ -51,13 +51,26 @@ Returns default deployments directory for an application.
 Options
 =======
 
--u, --user-level        Returns user-level location for
-                        an application deployments.
-                        Defaults to 'n'.
+-u, --user-level
 
--h                      Displays help.
--c                      Enable color output
--v                      Enable verbose output
+  Returns user-level location for
+  an application deployments.
+  Defaults to 'n'.
+
+
+-h, --help
+
+  Displays help.
+
+
+-c, --color
+
+  Enable color output.
+
+
+-v, --verbose
+
+  Enable verbose output.
 
 Bugs
 ====

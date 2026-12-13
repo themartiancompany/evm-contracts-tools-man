@@ -53,8 +53,14 @@ Checks whether an address is valid.
 Options
 =======
 
--h, --help                                    Display help.
--v, --verbose                                 Enable verbose output
+-h, --help                        
+
+  Display help.
+
+
+-v, --verbose 
+
+  Enable verbose output.
 
 
 Bugs
