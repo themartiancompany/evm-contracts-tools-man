@@ -17,5 +17,7 @@
      insert.domain.here/evm-contract-deployment-versions.html
 .. _evm-contract-deployments-dir:
      insert.domain.here/evm-contract-deployment-versions.html
-.. _EVMFS Github git repository:
+.. _ethereum-address-validate:
+     insert.domain.here/ethereum-address-validate.html
+.. _EVM Contracts Tools Github git repository:
      https://github.com/themartiancompany/evm-contract-tools

@@ -35,19 +35,19 @@ EVM Contracts Tools manual pages
 .. [1]  `evm-contract-call`_
 .. [2]  `evm-contract-deployer-get`_
 .. [3]  `evm-contract-deployment-abi`_
-.. [3]  `evm-contract-deployment-address`_
-.. [3]  `evm-contract-deployment-bytecode`_
-.. [3]  `evm-contract-deployment-compiler-output`_
-.. [4]  `evm-contract-deployment-networks`_
-.. [5]  `evm-contract-deployment-versions`_
-.. [5]  `evm-contract-deployments-dir`_
-.. [1]  `ethereum-address-validate`_
+.. [4]  `evm-contract-deployment-address`_
+.. [5]  `evm-contract-deployment-bytecode`_
+.. [6]  `evm-contract-deployment-compiler-output`_
+.. [7]  `evm-contract-deployment-networks`_
+.. [8]  `evm-contract-deployment-versions`_
+.. [9]  `evm-contract-deployments-dir`_
+.. [10]  `ethereum-address-validate`_
 
 
 See also
 ============
 
-.. [15]  `EVM Contracts Tools Github git repository`_
+.. [11]  `EVM Contracts Tools Github git repository`_
 
 Bugs
 =======
