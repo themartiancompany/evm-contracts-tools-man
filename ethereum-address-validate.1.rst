@@ -26,6 +26,9 @@
    along with this program.
    If not, see <https://www.gnu.org/licenses/>.
 
+.. role:: man(strong)
+.. role:: command(strong)
+.. role:: subcommand(strong)
 
 =============================
 ethereum-address-validate
@@ -41,7 +44,7 @@ Ethereum address validator
 Synopsis
 ========
 
-ethereum-address-validate *address* *[options]*
+:command:`ethereum-address-validate` *[options]* *address*
 
 
 Description
@@ -77,13 +80,20 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* evm-contract-call
-* evm-contract-deployer-get
-* evm-contract-deployment-address
-* evm-contract-deployments-dir
-* evm-contract-deployment-networks
-* evm-contract-deployment-versions
-* evm-contracts-abi-get
-* evm-wallet
+:man:`evm-contract-call`
+
+:man:`evm-contract-deployer-get`
+
+:man:`evm-contract-deployment-address`
+
+:man:`evm-contract-deployments-dir`
+
+:man:`evm-contract-deployment-networks`
+
+:man:`evm-contract-deployment-versions`
+
+:man:`evm-contracts-abi-get`
+
+:man:`evm-wallet`
 
 .. include:: variables.rst
