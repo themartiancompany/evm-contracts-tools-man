@@ -27,8 +27,12 @@
 SHELL ?= bash
 _VERSION ?= 0.0.92
 _PROJECT=evm-contracts-tools
-_MAN_DOMAIN ?= $(_PROJECT).man.humaninstrumentalityproject.org
+_GHPAGES_CUSTOM_DOMAIN ?= true
+_DOMAIN_ROOT ?= humaninstrumentalityproject.org
+_MAN_DOMAIN ?= $(_PROJECT).man.$(_DOMAIN_ROOT)
 _GITHUB_NS ?= themartiancompany
+_GH_PAGES_MAN_HTTP_URL ?= https://$(_GITHUB_NS).github.io/$(_PROJECT)-man
+_MAN_HTTP_URL ?= https://$(_MAN_DOMAIN)
 PREFIX ?= /usr/local
 DOC_DIR=$(DESTDIR)$(PREFIX)/share/doc/$(_PROJECT)
 DATA_DIR=$(DESTDIR)$(PREFIX)/share/$(_PROJECT)
@@ -65,15 +69,17 @@ build-man:
 	  "s/insert.version.here/$(_VERSION)/g" \
 	  "variables.rst" > \
 	  "build/variables.rst"; \
-	_DOMAIN="$(_PROJECT).man.$(_MAN_DOMAIN)"; \
-	_GH_DOMAIN="https://$(_GITHUB_NS).github.io/$(_PROJECT)-man"; \
+	_MAN_HTTP_URL="$(_MAN_HTTP_URL)"; \
+	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "true" ]]; then \
+	  _MAN_HTTP_URL="$(_GHPAGES_HTTP_URL)"; \
+	fi; \
 	cp \
 	  $(MAN_FILES) \
 	  "variables.rst" \
 	  "build"; \
 	if [[ "$(_GITHUB_NS)" != ""  ]]; then \
 	  sed \
-	    "s|insert.domain.here|$${_GH_DOMAIN}|g" \
+	    "s|insert.domain.here|$${_MAN_HTTP_URL}|g" \
 	    -i \
 	    "build/variables.rst"; \
 	fi; \
